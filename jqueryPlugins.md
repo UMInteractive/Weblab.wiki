@@ -1,0 +1,17 @@
+# Using jQuery Plugins
+
+## Class Examples
+
+http://fancyapps.com/fancybox/
+
+https://github.com/davatron5000/Lettering.js
+
+
+
+## Links to plugins
+
+http://www.creativebloq.com/jquery/top-jquery-plugins-6133175
+
+https://designshack.net/articles/javascript/40-awesome-jquery-plugins-you-need-to-check-out/
+
+https://plugins.jquery.com/
