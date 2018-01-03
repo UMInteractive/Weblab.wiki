@@ -40,6 +40,14 @@ Inline styles are CSS declarations that affect one element only, contained withi
 
 ```<h1 style="color:blue;margin-left:30px;">This is a heading.</h1>```
 
+## CSS Basics
+
+### The Declaration Block
+
+Basic Structure
+
+![Basic CSS Declaration](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/declaration-block.png)
+
 ### Selectors
 * tags
  * Most html tags
