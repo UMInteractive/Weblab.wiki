@@ -21,7 +21,7 @@
 
 ### Important HTML Tags
 
-[Intro to Tags](https://github.com/zevenrodriguez/CIM111/blob/master/week3/basicTags.html)
+For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doctor.com/)
 
 [Slides](https://github.com/zevenrodriguez/CIM111/blob/master/slides/HTML.pdf)
 
