@@ -23,27 +23,26 @@
 
 For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doctor.com/)
 
-[Slides](https://github.com/zevenrodriguez/CIM111/blob/master/slides/HTML.pdf)
 
 #### Head
 
-[doctype](http://www.w3schools.com/tags/tag_doctype.asp) - Defines the document type
+[doctype](http://html5doctor.com/element-index/#doctype) - Defines the document type
 
-[html](http://www.w3schools.com/tags/tag_html.asp) - Defines an HTML document
+[html](http://html5doctor.com/element-index/#html) - Defines an HTML document
 
-[head](http://www.w3schools.com/tags/tag_head.asp) - Defines information about the document
+[head](http://html5doctor.com/element-index/#head) - Defines information about the document
 
-[title](http://www.w3schools.com/tags/tag_title.asp) - Defines a title for the document
+[title](http://html5doctor.com/element-index/#title) - Defines a title for the document
 
-[link](http://www.w3schools.com/tags/tag_link.asp) - Defines the relationship between a document and an external resource
+[link](http://html5doctor.com/element-index/#link) - Defines the relationship between a document and an external resource
 
-[meta](http://www.w3schools.com/tags/tag_meta.asp) - Defines metadata about an HTML document
+[meta](http://html5doctor.com/element-index/#meta) - Defines metadata about an HTML document
 
-[style](http://www.w3schools.com/tags/tag_style.asp) - Defines style information for a document i.e. CSS
+[style](http://html5doctor.com/element-index/#style) - Defines style information for a document i.e. CSS
 
-[script](http://www.w3schools.com/tags/tag_script.asp) - Defines a client-side script
+[script](http://html5doctor.com/element-index/#script) - Defines a client-side script
 
-[noscript](http://www.w3schools.com/tags/tag_noscript.asp) - Defines an alternate content for users that do not support client-side scripts
+[noscript](http://html5doctor.com/element-index/#noscript) - Defines an alternate content for users that do not support client-side scripts
 
 #### Comments
 
@@ -51,111 +50,111 @@ For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doct
 
 #### Sections
 
-[body](http://www.w3schools.com/tags/tag_body.asp) - Defines the document's body
+[body](http://html5doctor.com/element-index/#body) - Defines the document's body
 
-[article](http://www.w3schools.com/tags/tag_article.asp) - Defines an article
+[article](http://html5doctor.com/element-index/#article) - Defines an article
 
-[nav](http://www.w3schools.com/tags/tag_nav.asp) - Defines navigation links
+[nav](http://html5doctor.com/element-index/#nav) - Defines navigation links
 
-[aside](http://www.w3schools.com/tags/tag_aside.asp) - Defines content aside from the page content section
+[aside](http://html5doctor.com/element-index/#aside) - Defines content aside from the page content section
 
-[header](http://www.w3schools.com/tags/tag_footer.asp) - Defines a header for a document or section
+[header](http://html5doctor.com/element-index/#header) - Defines a header for a document or section
 
-[footer](http://www.w3schools.com/tags/tag_footer.asp) - Defines a footer for a document or section
+[footer](http://html5doctor.com/element-index/#footer) - Defines a footer for a document or section
 
-[h1-h6](http://www.w3schools.com/tags/tag_hn.asp) - Defines HTML headings
+[h1-h6](http://html5doctor.com/element-index/#h1-h6) - Defines HTML headings
 
-[main](http://www.w3schools.com/tags/tag_main.asp) - Specifies the main content of a document
+[main](http://html5doctor.com/element-index/#main) - Specifies the main content of a document
 
-[address](http://www.w3schools.com/tags/tag_address.asp) - Defines contact information for the author/owner of a document/article
+[address](http://html5doctor.com/element-index/#address) - Defines contact information for the author/owner of a document/article
 
-[br](http://www.w3schools.com/tags/tag_br.asp) - Inserts a single line break
+[br](http://html5doctor.com/element-index/#br) - Inserts a single line break
 
 #### Grouping
 
-[p](http://www.w3schools.com/tags/tag_p.asp) - Defines a paragraph
+[p](http://html5doctor.com/element-index/#p) - Defines a paragraph
 
-[blockquote](http://www.w3schools.com/tags/tag_blockquote.asp) - Defines a section that is quoted from another source
+[blockquote](http://html5doctor.com/element-index/#blockquote) - Defines a section that is quoted from another source
 
-[ol](http://www.w3schools.com/tags/tag_ol.asp) - Defines an ordered list
+[ol](http://html5doctor.com/element-index/#ol) - Defines an ordered list
 
-[ul](http://www.w3schools.com/tags/tag_ul.asp) - Defines an unordered list
+[ul](http://html5doctor.com/element-index/#ul) - Defines an unordered list
 
-[li](http://www.w3schools.com/tags/tag_li.asp) - Defines a list item
+[li](http://html5doctor.com/element-index/#li) - Defines a list item
 
-[figure](http://www.w3schools.com/tags/tag_figure.asp) - Specifies self-contained content
+[figure](http://html5doctor.com/element-index/#figure) - Specifies self-contained content
 
-[figcaption](http://www.w3schools.com/tags/tag_figcaption.asp) - Defines a caption for a ```<figure>``` element
+[figcaption](http://html5doctor.com/element-index/#figcaption) - Defines a caption for a ```<figure>``` element
 
-[div](http://www.w3schools.com/tags/tag_div.asp) - Defines a section in a document
+[div](http://html5doctor.com/element-index/#div) - Defines a section with no special meaning in a document. Often used for children of a defined parent. 
 
 #### Tables
 
-[table](http://www.w3schools.com/tags/tag_table.asp) - Defines a table
+[table](http://html5doctor.com/element-index/#table) - Defines a table
 
-[tr](http://www.w3schools.com/tags/tag_tr.asp) - Defines a row in a table
+[tr](http://html5doctor.com/element-index/#tr) - Defines a row in a table
 
-[th](http://www.w3schools.com/tags/tag_th.asp) -Defines a header cell in a table
+[th](http://html5doctor.com/element-index/#th) -Defines a header cell in a table
 
-[td](http://www.w3schools.com/tags/tag_td.asp) - Defines a cell in a table
+[td](http://html5doctor.com/element-index/#td) - Defines a cell in a table
 
 #### Forms
 
-[form](http://www.w3schools.com/tags/tag_form.asp) - Defines an HTML form for user input
+[form](http://html5doctor.com/element-index/#form) - Defines an HTML form for user input
 
-[fieldset](http://www.w3schools.com/tags/tag_fieldset.asp) - Groups related elements in a form
+[fieldset](http://html5doctor.com/element-index/#fieldset) - Groups related elements in a form
 
-[label](http://www.w3schools.com/tags/tag_label.asp) - Defines a label for an <input> element
+[label](http://html5doctor.com/element-index/#label) - Defines a label for an <input> element
 
-[input](http://www.w3schools.com/tags/tag_input.asp) -Defines an input control
+[input](http://html5doctor.com/element-index/#input) -Defines an input control
 
-[button](http://www.w3schools.com/tags/tag_button.asp) - Defines a clickable button
+[button](http://html5doctor.com/element-index/#button) - Defines a clickable button
 
-[select](http://www.w3schools.com/tags/tag_select.asp) - Defines a drop-down list
+[select](http://html5doctor.com/element-index/#select) - Defines a drop-down list
 
-[option](http://www.w3schools.com/tags/tag_option.asp) - Defines an option in a drop-down list
+[option](http://html5doctor.com/element-index/#option) - Defines an option in a drop-down list
 
-[textarea](http://www.w3schools.com/tags/tag_textarea.asp) - Defines a multiline input control (text area)
+[textarea](http://html5doctor.com/element-index/#textarea) - Defines a multiline input control (text area)
 
 ####Embedded
 
-[img](http://www.w3schools.com/tags/tag_img.asp) - Defines an image
+[img](http://html5doctor.com/element-index/#img) - Represents an image
 
-[iframe](http://www.w3schools.com/tags/tag_iframe.asp) - Defines an inline frame
+[iframe](http://html5doctor.com/element-index/#iframe) - Defines an inline frame
 
-[embed](http://www.w3schools.com/tags/tag_embed.asp) - Defines a container for an external (non-HTML) application
+[embed](http://html5doctor.com/element-index/#embed) - Defines a container for an external (non-HTML) application
 
-[object](http://www.w3schools.com/tags/tag_object.asp) - Defines an embedded object
+[object](http://html5doctor.com/element-index/#object) - Defines an embedded object
 
-[video](http://www.w3schools.com/tags/tag_video.asp) - Defines a video or movie
+[video](http://html5doctor.com/element-index/#video) - Defines a video or movie
 
-[audio](http://www.w3schools.com/tags/tag_audio.asp) - Defines sound content
+[audio](http://html5doctor.com/element-index/#audio) - Defines sound content
 
-[canvas](http://www.w3schools.com/tags/tag_canvas.asp) - Used to draw graphics, on the fly, via scripting (usually JavaScript)
+[canvas](http://html5doctor.com/element-index/#canvas) - Used to draw graphics, on the fly, via scripting (usually JavaScript)
 
 #### Text-level
 
-[a](http://www.w3schools.com/tags/tag_a.asp) - Defines a hyperlink
+[a](http://html5doctor.com/element-index/#a) - Defines a hyperlink
 
-[em](http://www.w3schools.com/tags/tag_em.asp) - Defines emphasized text
+[em](http://html5doctor.com/element-index/#em) - Defines emphasized text
 
-[strong](http://www.w3schools.com/tags/tag_strong.asp) - Defines important text
+[strong](http://html5doctor.com/element-index/#strong) - Defines important text
 
-[i](http://www.w3schools.com/tags/tag_i.asp) - Defines a part of text in an alternate voice or mood
+[i](http://html5doctor.com/element-index/#i) - Defines a part of text in an alternate voice or mood
 
-[b](http://www.w3schools.com/tags/tag_b.asp) - Defines bold text
+[b](http://html5doctor.com/element-index/#b) - Defines bold text
 
-[u](http://www.w3schools.com/tags/tag_u.asp) - Underline
+[u](http://html5doctor.com/element-index/#u) - Underline
 
-[s](http://www.w3schools.com/tags/tag_s.asp) - Defines text that is no longer correct
+[s](http://html5doctor.com/element-index/#s) - Defines text that is no longer correct
 
-[small](http://www.w3schools.com/tags/tag_small.asp) - Defines smaller text
+[small](http://html5doctor.com/element-index/#smaller) - Defines smaller text
 
-[abbr](http://www.w3schools.com/tags/tag_abbr.asp) - Defines an abbreviation or an acronym
+[abbr](http://html5doctor.com/element-index/#abbr) - Defines an abbreviation or an acronym
 
-[q](http://www.w3schools.com/tags/tag_q.asp) - Defines a short quotation
+[q](http://html5doctor.com/element-index/#q) - Defines a short quotation
 
-[cite](http://www.w3schools.com/tags/tag_cite.asp) -  tag defines the title of a work (e.g. a book, a song, a movie, a TV show, a painting, a sculpture, etc.)
+[cite](http://html5doctor.com/element-index/#cite) -  tag defines the title of a work (e.g. a book, a song, a movie, a TV show, a painting, a sculpture, etc.)
 
 *From w3schools*
 
