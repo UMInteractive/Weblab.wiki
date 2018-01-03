@@ -2,9 +2,9 @@
 
 [CSS Slides](https://github.com/zevenrodriguez/CIM111/blob/master/slides/CSS.pdf)
 
- [CSS Reference](https://www.w3schools.com/cssref/default.asp)
+[CSS Reference](https://www.w3schools.com/cssref/default.asp)
 
-[CSS Snippets CSS Tricks] (https://css-tricks.com/snippets/css/)
+[CSS Snippets CSS Tricks](https://css-tricks.com/snippets/css/)
 
 CSS works by using selectors. Selectors are the ways you target elements on the page.
 
