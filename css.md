@@ -63,13 +63,30 @@ Declaration Blocks
 
 
 
-### Selectors
-* tags
- * Most html tags
-* id
- * Used to style one element on your page
-* class
- * Used to style multiple elements on the page
+## Selectors
+
+### Element Selectors
+
+Element selectors can be applied to HTML elements (tags) in your document.
+
+Here is some HTML:
+
+```
+<p>all the paragraphs are orange</p>
+<div>all the divs must be green</div>
+```
+
+Here is some CSS:
+
+```
+p {
+   color: orange;
+}
+div {
+   color: green;
+}
+```
+
 
 
 
