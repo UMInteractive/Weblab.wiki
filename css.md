@@ -87,7 +87,8 @@ div {
 }
 ```
 
-
+<p data-height="265" data-theme-id="0" data-slug-hash="pprLqb" data-default-tab="html,result" data-user="grinfax" data-embed-version="2" data-pen-title="CSS Element" class="codepen">See the Pen <a href="https://codepen.io/grinfax/pen/pprLqb/">CSS Element</a> by Kim Grinfeder (<a href="https://codepen.io/grinfax">@grinfax</a>) on <a href="https://codepen.io">CodePen</a>.</p>
+<script async src="https://production-assets.codepen.io/assets/embed/ei.js"></script>
 
 
 ## LOADING AN EXTERNAL FONT
