@@ -2,15 +2,17 @@
 
 [CSS Slides](https://github.com/zevenrodriguez/CIM111/blob/master/slides/CSS.pdf)
 
-[CSS Reference](https://www.w3schools.com/cssref/default.asp)
+[CSS Reference](https://css-tricks.com/almanac/)
 
-[CSS Snippets CSS Tricks](https://css-tricks.com/snippets/css/)
+[CSS Snippets](https://css-tricks.com/snippets/css/)
+
+[&#128214; How CSS Works](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/How_CSS_works)
 
 CSS works by using selectors. Selectors are the ways you target elements on the page.
 
 CSS can be written in 3 locations:
 
-* In the head
+* Internal Stylesheet (AVOID)
 ```
 <head>
  <style>
@@ -22,9 +24,9 @@ CSS can be written in 3 locations:
 
 <head>
 ```
-* External File
+* External Stylesheet
  * ```<link rel="stylesheet" type="text/css" href="mystyle.css">```
-* Inline Style
+* Inline Style (AVOID)
  * ```<h1 style="color:blue;margin-left:30px;">This is a heading.</h1>```
 
 ### Selectors
