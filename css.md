@@ -46,7 +46,22 @@ Inline styles are CSS declarations that affect one element only, contained withi
 
 Basic Structure
 
-![Basic CSS Declaration](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/declaration-block.png)
+![Basic CSS Declaration](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/basic-structure.png)
+
+A Declaration
+
+![CSS Declaration](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/declaration.png)
+
+Multiple Selectors
+
+![Multiple selectors](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/multiple-selectors.png)
+
+Declaration Blocks
+
+![CSS Declaration Blocks](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/declaration-blocks.png)
+
+
+
 
 ### Selectors
 * tags
