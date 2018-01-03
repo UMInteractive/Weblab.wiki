@@ -48,13 +48,13 @@ Basic Structure
 
 ![Basic CSS Declaration](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/basic-structure.png)
 
-A Declaration
-
-![CSS Declaration](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/declaration.png)
-
 Multiple Selectors
 
 ![Multiple selectors](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/multiple-selectors.png)
+
+A Declaration
+
+![CSS Declaration](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/declaration.png)
 
 Declaration Blocks
 
