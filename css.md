@@ -10,9 +10,18 @@
 
 CSS works by using selectors. Selectors are the ways you target elements on the page.
 
-CSS can be written in 3 locations:
+CSS can be written using three methods:
 
-* Internal Stylesheet (AVOID)
+### External Stylesheet
+
+An external stylesheet is when you have your CSS written in a separate file with a .css extension, and you reference it from an HTML <link> element. This is the preferred method of loading your styles.
+
+```<link rel="stylesheet" type="text/css" href="mystyle.css">```
+
+### Internal Stylesheet (AVOID)
+
+An internal stylesheet is where you don't have an external CSS file, but instead place your CSS inside a <style> element, contained inside the HTML <head>. Use this only in single page sites or when you want to overwrite a linked stylesheet called before. The HTML would look like this:
+
 ```
 <head>
  <style>
@@ -24,10 +33,12 @@ CSS can be written in 3 locations:
 
 <head>
 ```
-* External Stylesheet
- * ```<link rel="stylesheet" type="text/css" href="mystyle.css">```
-* Inline Style (AVOID)
- * ```<h1 style="color:blue;margin-left:30px;">This is a heading.</h1>```
+
+### Inline Style (AVOID)
+
+Inline styles are CSS declarations that affect one element only, contained within a style attribute:
+
+```<h1 style="color:blue;margin-left:30px;">This is a heading.</h1>```
 
 ### Selectors
 * tags
