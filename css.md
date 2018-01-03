@@ -6,7 +6,7 @@
 
 [CSS Snippets](https://css-tricks.com/snippets/css/)
 
-[&#129299; How CSS Works](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/How_CSS_works)
+[&#x1f453; How CSS Works](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/How_CSS_works)
 
 CSS works by using selectors. Selectors are the ways you target elements on the page.
 
