@@ -22,7 +22,7 @@ An external stylesheet is when you have your CSS written in a separate file with
 
 An internal stylesheet is where you don't have an external CSS file, but instead place your CSS inside a <style> element, contained inside the HTML <head>. Use this only in single page sites or when you want to overwrite a linked stylesheet called before. The HTML would look like this:
 
-```
+```html
 <head>
  <style>
   p{
@@ -71,14 +71,14 @@ Element selectors can be applied to HTML elements (tags) in your document.
 
 Here is some HTML:
 
-```
+```html
 <p>all the paragraphs are orange</p>
 <div>all the divs must be green</div>
 ```
 
 Here is some CSS:
 
-```
+```css
 p {
    color: orange;
 }
