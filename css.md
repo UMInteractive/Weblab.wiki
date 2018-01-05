@@ -87,8 +87,7 @@ div {
 }
 ```
 
-<iframe height='265' scrolling='no' title='CSS Element' src='//codepen.io/grinfax/embed/pprLqb/?height=265&theme-id=0&default-tab=html,result&embed-version=2' frameborder='no' allowtransparency='true' allowfullscreen='true' style='width: 100%;'>
-</iframe>
+
 
 
 ## LOADING AN EXTERNAL FONT
