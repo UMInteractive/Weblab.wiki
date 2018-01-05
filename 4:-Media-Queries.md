@@ -4,7 +4,7 @@
 
 CSS had built in function that let you decide what CSS to display. There are 2 ways to activate responsive styles. You can select styles to load within the style tag or you can use link tags to load CSS documents
 
-```
+```HTML
 
 <!DOCTYPE html><!--The doctype sets the -->
 <html>
@@ -45,7 +45,7 @@ Here we use the @media CSS variable to change a CSS tag. It is always useful to 
 
 Here was are using the media variable in the link tag allowing you to load different css documents depending on size.
 
-```
+```HTML
 
 <!DOCTYPE html>
 
@@ -93,4 +93,6 @@ Here was are using the media variable in the link tag allowing you to load diffe
 
 ###IMPORT FROM ANOTHER CSS DOCUMENT
 
+```CSS
 @import "desktop.css";
+```
