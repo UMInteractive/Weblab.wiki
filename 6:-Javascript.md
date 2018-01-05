@@ -23,12 +23,15 @@ Download and place in your js folder
 
 #### Local Version
 
+```HTML
 <script src="js/jquery-3.2.1.min.js"></script>
+```
 
 #### Remote Version
 
+```HTML
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-
+```
 
 ## jQuery Assignment
 
