@@ -155,4 +155,4 @@ The end result would look like:
 }
 ```
 
-Complete documentation can be found [here](https://developers.google.com/fonts/docs/getting_started).
+Complete documentation on how to embed and customize fonts can be found [here](https://developers.google.com/fonts/docs/getting_started).
