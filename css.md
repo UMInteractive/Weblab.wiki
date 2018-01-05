@@ -94,8 +94,65 @@ div {
 
 If you want custom fonts on your page you will need to add a custom font to your design. The easiest way to do this is with [Google Fonts](https://fonts.google.com/)
 
-### Step 1
-Go to [Google Fonts](https://fonts.google.com/) and select one or more fonts. 
+### Step 1: Select Fonts
+Go to [Google Fonts](https://fonts.google.com/) and select one or more fonts.  
 
 ![Google fonts](https://github.com/UMInteractive/Weblab/blob/master/images/gfonts.png?raw=true)
 
+You can select by clicking on the red "+"sign above each font.
+
+![Google font select](https://github.com/UMInteractive/Weblab/blob/master/images/gfonts-select.png?raw=true)
+
+### Step 2: Copy code
+Once you selected the fonts you need click on the bottom bar to view your library.
+
+![Font bar](https://github.com/UMInteractive/Weblab/blob/master/images/gfonts-bar.png?raw=true)
+
+This panel will provide you with all the code you need to embed custom fonts. 
+
+![Google Fonts Panel](https://github.com/UMInteractive/Weblab/blob/master/images/gfonts-panel.png?raw=true)
+
+### Step 3: Paste Code
+
+Here is an example of a google Font used in a web page: 
+
+```HTML
+<html>
+  <head>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family= Lobster">
+    <style>
+      body {
+        font-family: 'Lobster', cursive;
+        font-size: 48px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>Love my Web Lab class!</div>
+  </body>
+</html>
+```
+
+The end result would look like:
+
+!(Web Lab Love)[https://github.com/UMInteractive/Weblab/blob/master/images/loveweblab.png?raw=true]
+
+*Here's a breakdown:
+
+1) Add a stylesheet link to request the desired web font(s)
+
+```HTML
+<link rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Font+Name">
+```
+
+2) Style an element with the requested web font, either in a stylesheet:
+
+```CSS
+.css-selector {
+  font-family: 'Font Name', serif;
+}
+```
+
+Complete documentation can be found [here](https://developers.google.com/fonts/docs/getting_started).
