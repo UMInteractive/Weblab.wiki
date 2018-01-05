@@ -92,16 +92,10 @@ div {
 
 ## LOADING AN EXTERNAL FONT
 
-[Google Fonts](https://fonts.google.com/)
+If you want custom fonts on your page you will need to add a custom font to your design. The easiest way to do this is with [Google Fonts](https://fonts.google.com/)
 
-You can link your font
+### Step 1
+Go to [Google Fonts](https://fonts.google.com/) and select one or more fonts. 
 
-<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+![Google fonts](https://github.com/UMInteractive/Weblab/blob/master/images/gfonts.png?raw=true)
 
-Or include this at the top of your with in your style tag or external CSS Document
-
-@import url('https://fonts.googleapis.com/css?family=Roboto');
-
-In your css:
-
-font-family: 'Roboto', sans-serif;
