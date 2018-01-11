@@ -1,4 +1,6 @@
-# HTML/Resume Assignment (100 Points) Oct 9-10th
+
+# Github Setup Assignment
+Create a hw folder in your CIM111 repository folder. For each assignment create a folder.
 
 Create an index.html file in your hw folder. All assignments must be linked to this page.
 
@@ -7,7 +9,7 @@ In your index.html page include:
 * Your name
 * List of links to assignments
 
-For this assignment, you will be asked to create a personal resumé. If you already have one, please start a new page from scratch. Your personal resumé should contain the following items:
+# HTML/Resume Assignment
 
 * Your name, at the top of the page as an h1 heading.
 * Use header tags for all section heads
@@ -33,8 +35,7 @@ For this assignment, you will be asked to create a personal resumé. If you alre
 Create a resume folder. Place an index.html file in the folder. Then place your code in that file. Create an images folder in your resume folder. When you are finished, place your resume folder in your ftp hw folder. Please link your folder on the index.html file in your hw folder.
 
 
-
-# HTML/CSS Assignment (100 Points) - Due OCT 18-19th
+# HTML/CSS Assignment
 
 Style your Resume using CSS styling elements
 * Create 2 links
@@ -49,7 +50,7 @@ Style your Resume using CSS styling elements
  * Must use each class more the once
 * Make sure the webpage and css works. - 5 points
 
-## Responsive Site (200 Points) - Nov 15-16th
+# Responsive Site
 
 For this assignment, you will be asked to create a personal site.  You must create a 3-page minimum responsive website about a special topic. Choose a hobby, cause, or any topic you might be interested in. Use media queries to create a dynamic multi-column layout.
 
@@ -70,7 +71,7 @@ Points
  * Styles where appropriate
 
 
- ## jQuery Assignment 1 - How to Website Due Nov 29-30th
+# jQuery Assignment 1 - How to Website
 
  Create a one how-to html page. Create a recipe page or how to make something, i.e. craft. Your page should have a minimum of 5 steps. Take images or video. Use organizational tags and css to organize and style your page. Include ingredients, directions, and Tips.
 
@@ -85,7 +86,7 @@ Points
 
  Worth 100 points (25 points per event), 25 points for creativity/design
 
- ## Homework: jQuery Assignment 2 (100 Points) Dec 6-7th
+# jQuery Assignment 2 (100 Points) Dec 6-7th
 
  Choose and implement a jQuery plugin. Create a one page site about a place you would like to visit. You must apply the plugin on a minimum of 5 Elements or areas on your site.
 
@@ -102,39 +103,14 @@ Points
   * Using CSS Creatively (10 Points)
   * Making your site presentable
 
-  # Final Due Dec 18-19th
 
-  ## Creative Brief & Wireframe (50 Points) Due Dec 4-5th
-
-  ### What’s a creative brief?
-
-  In the best cases, a creative brief is a document created through initial meetings, interviews, readings and discussions between a client and designer before any work begins. Throughout the project, the creative brief continues to inform and guide the work. A good creative brief will answer these questions:
-  * What is this project?
-  * Who is it for?
-  * Why are we doing it?
-  * What needs to be done? By whom? By when?
-  * Where and how will it be used?
-
-  [The 10 most important things to include in a creative brief](https://www.mohawkconnects.com/feltandwire/2011/02/08/the-creative-brief-10-things-it-must-include/)
-  1. Background Summary: Who is the client? What is the product or service? What are the strengths, weaknesses, opportunities and threats (or SWOTs) involved with this product or service? Are there existing research, reports and other documents that help you understand the situation?
-  2. Overview: What is the project? What are we designing and why? Why do we need this project? What’s the opportunity?
-  3. Drivers: What is our goal for this project? What are we trying to achieve? What is the purpose of our work? What are our top three objectives?
-  4. Audience: Who are we talking to? What do they think of us? Why should they care?
-  5. Competitors: Who is the competition? What are they telling the audience that we should be telling them? SWOT analysis on them? What differentiates us from them?
-  6. Tone: How should we be communicating? What adjectives describe the feeling or approach?
-  7. Message: What are we saying with this piece exactly? Are the words already developed or do we need to develop them? What do we want audiences to take away?
-  8. Visuals: Are we developing new images or picking up existing ones? If we are creating them, who/what/where are we photographing or illustrating? And why?
-  9. Details: Any mandatory information that must be included? List of deliverables? Preconceived ideas? Format parameters? Limitations and restrictions? Timeline, schedule, budget?
-  10. People: Who are we reporting to? Who exactly is approving this work? Who needs to be informed of our progress? By what means?
-
-
-  ## FINAL PROJECT (300 POINTS)
+## FINAL PROJECT (300 POINTS)
 
   The final project will be either a website for a portfolio, a story, or on a subject you care deeply about. This assignment will be broken up into smaller segments:
 
   * Deploying a website (50 Points)
   * Design/Responsiveness (50 Points)
-  * Plugins  (50 Points)
+  * Plugins  (50 Points) EC
   * Posting and formatting content Your grade will be based on the following parameters:
     * Creativity (50 Points)
     * Making sure your images and content express the intent of your site
@@ -147,7 +123,33 @@ Points
    * Content quality – Clear message (what are you saying)
    * Good use of plugins
 
-  ## ONLINE MARKETING AND SEO PLAN (50 POINTS)
+# Creative Brief & Wireframe
+
+### List 5 portfolios you admire
+
+### What’s a creative brief?
+
+     In the best cases, a creative brief is a document created through initial meetings, interviews, readings and discussions between a client and designer before any work begins. Throughout the project, the creative brief continues to inform and guide the work. A good creative brief will answer these questions:
+     * What is this project?
+     * Who is it for?
+     * Why are we doing it?
+     * What needs to be done? By whom? By when?
+     * Where and how will it be used?
+
+     [The 10 most important things to include in a creative brief](https://www.mohawkconnects.com/feltandwire/2011/02/08/the-creative-brief-10-things-it-must-include/)
+     1. Background Summary: Who is the client? What is the product or service? What are the strengths, weaknesses, opportunities and threats (or SWOTs) involved with this product or service? Are there existing research, reports and other documents that help you understand the situation?
+     2. Overview: What is the project? What are we designing and why? Why do we need this project? What’s the opportunity?
+     3. Drivers: What is our goal for this project? What are we trying to achieve? What is the purpose of our work? What are our top three objectives?
+     4. Audience: Who are we talking to? What do they think of us? Why should they care?
+     5. Competitors: Who is the competition? What are they telling the audience that we should be telling them? SWOT analysis on them? What differentiates us from them?
+     6. Tone: How should we be communicating? What adjectives describe the feeling or approach?
+     7. Message: What are we saying with this piece exactly? Are the words already developed or do we need to develop them? What do we want audiences to take away?
+     8. Visuals: Are we developing new images or picking up existing ones? If we are creating them, who/what/where are we photographing or illustrating? And why?
+     9. Details: Any mandatory information that must be included? List of deliverables? Preconceived ideas? Format parameters? Limitations and restrictions? Timeline, schedule, budget?
+     10. People: Who are we reporting to? Who exactly is approving this work? Who needs to be informed of our progress? By what means?
+
+
+# ONLINE MARKETING AND SEO PLAN (50 POINTS)
 
   Come up with a marketing plan for your website. Explain your business rationale and how you are going to reach your target audience? Based on your objectives, come up with a marketing recommendation for your site. Choose either twitter, google adwords, or facebook. List what keywords are you going to buy? What is the duration of your campaign and total cost?
 
