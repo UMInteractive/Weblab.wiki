@@ -1,5 +1,9 @@
 # CSS
 
+## HTML & CSS Related Chapters
+
+Chapters 10-13
+
 [CSS Slides](https://github.com/zevenrodriguez/CIM111/blob/master/slides/CSS.pdf)
 
 [CSS Reference](https://css-tricks.com/almanac/)
@@ -108,13 +112,13 @@ Once you selected the fonts you need click on the bottom bar to view your librar
 
 ![Font bar](https://github.com/UMInteractive/Weblab/blob/master/images/gfonts-bar.png?raw=true)
 
-This panel will provide you with all the code you need to embed custom fonts. 
+This panel will provide you with all the code you need to embed custom fonts.
 
 ![Google Fonts Panel](https://github.com/UMInteractive/Weblab/blob/master/images/gfonts-panel.png?raw=true)
 
 ### Step 3: Paste Code
 
-Here is an example of a google Font used in a web page: 
+Here is an example of a google Font used in a web page:
 
 ```HTML
 <html>

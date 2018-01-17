@@ -19,6 +19,10 @@
 
 ```
 
+## HTML & CSS Related Chapters
+
+Chapters 1-5
+
 ### Important HTML Tags
 
 For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doctor.com/)
@@ -86,7 +90,7 @@ For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doct
 
 [figcaption](http://html5doctor.com/element-index/#figcaption) - Defines a caption for a ```<figure>``` element
 
-[div](http://html5doctor.com/element-index/#div) - Defines a section with no special meaning in a document. Often used for children of a defined parent. 
+[div](http://html5doctor.com/element-index/#div) - Defines a section with no special meaning in a document. Often used for children of a defined parent.
 
 #### Tables
 

@@ -1,5 +1,5 @@
 
-# Github Setup Assignment
+# Github Setup Assignment - 
 Create a hw folder in your CIM111 repository folder. For each assignment create a folder.
 
 Create an index.html file in your hw folder. All assignments must be linked to this page.
