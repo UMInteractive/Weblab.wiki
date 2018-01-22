@@ -1,5 +1,7 @@
 # Intro to HTML
 
+### [Slides](https://docs.google.com/presentation/d/1ycveBTmap2rG-v4u8br47lPXIT2Ay9yLnSyEOOdNJk8/edit?usp=sharing)
+
 ```html
 
 <!DOCTYPE html>
@@ -59,7 +61,7 @@ For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doct
 ```
 
 [title](http://html5doctor.com/element-index/#title) - Defines a title for the document
-The title is visible when someone bookmarks a page, on the tab and as the main link in Google's search results page. 
+The title is visible when someone bookmarks a page, on the tab and as the main link in Google's search results page.
 
 ```html
 <title>This is the title of the page</title>
