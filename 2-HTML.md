@@ -1,6 +1,6 @@
 # Intro to HTML
 
-```
+```html
 
 <!DOCTYPE html>
 
