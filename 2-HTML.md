@@ -36,10 +36,35 @@ For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doct
 ```
 
 [html](http://html5doctor.com/element-index/#html) - Defines an HTML document
+```html
+<html></html>
+```
 
 [head](http://html5doctor.com/element-index/#head) - Defines information about the document
+```html
+<!DOCTYPE html>
+
+<html>
+
+   <head>
+       <title>My super awesome website!!!</title>
+   </head>
+
+   <body>
+       <h1>Hello World!!!!</h1>
+   </body>
+
+
+</html>
+```
 
 [title](http://html5doctor.com/element-index/#title) - Defines a title for the document
+The title is visible when someone bookmarks a page, on the tab and as the main link in Google's search results page. 
+
+```html
+<title>This is the title of the page</title>
+```
+
 
 [link](http://html5doctor.com/element-index/#link) - Defines the relationship between a document and an external resource
 
