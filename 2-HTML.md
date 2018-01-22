@@ -31,6 +31,9 @@ For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doct
 #### Head
 
 [doctype](http://html5doctor.com/element-index/#doctype) - Defines the document type
+```html
+<!DOCTYPE HTML>
+```
 
 [html](http://html5doctor.com/element-index/#html) - Defines an HTML document
 
