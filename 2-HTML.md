@@ -190,10 +190,60 @@ The title is visible when someone bookmarks a page, on the tab and as the main l
 
 [cite](http://html5doctor.com/element-index/#cite) -  tag defines the title of a work (e.g. a book, a song, a movie, a TV show, a painting, a sculpture, etc.)
 
-*From w3schools*
+*From html5 doctor*
 
 #### SPECIAL CHARACTERS
 
 [Symbols](http://www.w3schools.com/html/html_symbols.asp)
 
 [Entities](http://www.w3schools.com/html/html_entities.asp)
+
+### Relative vs Absolute links
+
+When you link an image (img tag) with the src attribute or a hyperlink (a tag), their are 2 options for linking documents or image files.
+
+```html
+
+<img src="">
+
+<a href="">Click here</a>
+
+```
+
+#### Absolute links
+
+These links locate the exact location of a file on a server.
+
+https://github.com/zevenrodriguez/Weblab/blob/master/images/loveweblab.png
+
+In the above example, after top level domain (.com) the slash indicates to the server to search subsequent folders till it finds the file you are looking for. In this case, github server looks for a zevenrodriguez folder, then in that folder it look for the Weblab folder, etc.
+
+#### Relative links
+
+When a server opens a document that contains a relative link, it starts searching through folders starting from the folder where the open document is opened from.
+
+```html
+<img src="images/loveweblab.png">
+```
+
+For example, if in your index.html file you reference an image in a tag like above, the server looks for an images folder where the index.html is located. Then it finds the file inside that images folder.
+
+For more info [read](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/) 
+
+
+
+### Image Width and Height attributes
+
+```html
+<!-- If just width attribute is set on an image, the image will scale the height proportionally based on the width size-->
+  <img src="images/penguin.jpg" width="320">
+
+  <!-- If just height attribute is set on an image, the image will scale the width proportionally based on the height size-->
+
+    <img src="images/penguin.jpg" height="320">
+
+  <!-- If a width and height is set on an image, the image will scale to the exact pixel size entered-->
+
+  <img src="images/penguin.jpg" width="320" height="320">
+
+```
