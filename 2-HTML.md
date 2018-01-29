@@ -273,3 +273,9 @@ For more info [read](https://www.coffeecup.com/help/articles/absolute-vs-relativ
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
+
+### SECTIONS VS ARTICLES
+
+Think of sections like chapters of a book. They all have something to do with each other. Articles are stories, blog posts, or piece that can stand on there own.
+
+[About Semantic Elements](http://vanseodesign.com/web-design/html5-semantic-elements/)
