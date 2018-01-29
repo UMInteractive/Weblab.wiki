@@ -236,15 +236,16 @@ For more info [read](https://www.coffeecup.com/help/articles/absolute-vs-relativ
 
 ```html
 <!-- If just width attribute is set on an image, the image will scale the height proportionally based on the width size-->
-  <img src="images/penguin.jpg" width="320">
 
-  <!-- If just height attribute is set on an image, the image will scale the width proportionally based on the height size-->
+<img src="images/penguin.jpg" width="320">
 
-    <img src="images/penguin.jpg" height="320">
+<!-- If just height attribute is set on an image, the image will scale the width proportionally based on the height size-->
 
-  <!-- If a width and height is set on an image, the image will scale to the exact pixel size entered-->
+<img src="images/penguin.jpg" height="320">
 
-  <img src="images/penguin.jpg" width="320" height="320">
+<!-- If a width and height is set on an image, the image will scale to the exact pixel size entered-->
+
+<img src="images/penguin.jpg" width="320" height="320">
 
 ```
 
