@@ -228,7 +228,7 @@ When a server opens a document that contains a relative link, it starts searchin
 
 For example, if in your index.html file you reference an image in a tag like above, the server looks for an images folder where the index.html is located. Then it finds the file inside that images folder.
 
-For more info [read](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/) 
+For more info [read](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
 
 
 
@@ -246,4 +246,29 @@ For more info [read](https://www.coffeecup.com/help/articles/absolute-vs-relativ
 
   <img src="images/penguin.jpg" width="320" height="320">
 
+```
+
+### Meta tags
+
+##### Define keywords for search engines:
+
+```html
+<meta name="keywords" content="HTML, CSS, XML, XHTML, JavaScript">
+```
+
+##### Define a description of your web page:
+
+```html
+<meta name="description" content="Free Web tutorials on HTML and CSS">
+```
+##### Define the author of a page:
+
+```html
+<meta name="author" content="John Doe">
+```
+
+##### Setting the viewport to make your website look good on all devices:
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
