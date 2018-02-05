@@ -48,6 +48,10 @@ Inline styles are CSS declarations that affect one element only, contained withi
 
 ## CSS Basics
 
+### Box Model
+
+!(Box Model)[https://mdn.mozillademos.org/files/8685/boxmodel-(3).png]
+
 ### The Declaration Block
 
 Basic Structure
