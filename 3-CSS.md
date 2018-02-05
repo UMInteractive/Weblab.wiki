@@ -42,7 +42,9 @@ An internal stylesheet is where you don't have an external CSS file, but instead
 
 Inline styles are CSS declarations that affect one element only, contained within a style attribute:
 
-```<h1 style="color:blue;margin-left:30px;">This is a heading.</h1>```
+```
+<h1 style="color:blue;margin-left:30px;">This is a heading.</h1>
+```
 
 ## CSS Basics
 
@@ -63,9 +65,6 @@ A Declaration
 Declaration Blocks
 
 ![CSS Declaration Blocks](https://raw.githubusercontent.com/UMInteractive/Weblab/master/images/declaration-blocks.png)
-
-
-
 
 ## Selectors
 
@@ -90,8 +89,6 @@ div {
    color: green;
 }
 ```
-
-
 
 
 ## LOADING AN EXTERNAL FONT
@@ -142,7 +139,7 @@ The end result would look like:
 
 !(Web Lab Love)[https://github.com/UMInteractive/Weblab/blob/master/images/loveweblab.png?raw=true]
 
-*Here's a breakdown:
+### Here's a breakdown:
 
 1) Add a stylesheet link to request the desired web font(s)
 
