@@ -4,7 +4,7 @@
 
 Chapters 10-13
 
-[CSS Slides](https://github.com/zevenrodriguez/CIM111/blob/master/slides/CSS.pdf)
+[CSS Slides](https://docs.google.com/presentation/d/1uGclhzfMkr0daXyP56A07KdOZzSQPDhWK29lBRQZOKM/edit?usp=sharing)
 
 [CSS Reference](https://css-tricks.com/almanac/)
 
