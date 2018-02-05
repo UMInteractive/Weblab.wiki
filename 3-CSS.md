@@ -137,7 +137,7 @@ Here is an example of a google Font used in a web page:
 
 The end result would look like:
 
-!(Web Lab Love)[https://github.com/UMInteractive/Weblab/blob/master/images/loveweblab.png?raw=true]
+![Web Lab Love](https://github.com/UMInteractive/Weblab/blob/master/images/loveweblab.png?raw=true)
 
 ### Here's a breakdown:
 
