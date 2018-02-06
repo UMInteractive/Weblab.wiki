@@ -1,6 +1,6 @@
 
 
-[Responsive Web Slides](https://github.com/zevenrodriguez/CIM111/blob/master/slides/ResponsiveWeb.pdf)
+[Responsive Web Slides](https://docs.google.com/presentation/d/18lylN9PDPGNQlfykhu9IDg4vQbw9f_d3cQ5I1x9KrxQ/edit?usp=sharing)
 
 CSS had built in function that let you decide what CSS to display. There are 2 ways to activate responsive styles. You can select styles to load within the style tag or you can use link tags to load CSS documents
 
