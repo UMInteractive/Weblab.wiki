@@ -2,7 +2,7 @@
 
 ## HTML & CSS Related Chapters
 
-Chapters 10-13
+Pages 228-336
 
 [CSS Slides](https://docs.google.com/presentation/d/1uGclhzfMkr0daXyP56A07KdOZzSQPDhWK29lBRQZOKM/edit?usp=sharing)
 
@@ -162,3 +162,32 @@ The end result would look like:
 ```
 
 Complete documentation on how to embed and customize fonts can be found [here](https://developers.google.com/fonts/docs/getting_started).
+
+#### Common CSS Properties
+
+###### Text
+
+* color
+* font-family
+* font-customize
+* font-weight
+* text-declaration
+* text-align
+* list-styles
+* line-height
+* text-transform
+* text-indent
+
+
+
+###### Grid and Position
+
+* border
+* border-width
+* border-style
+* border-color
+* padding
+* margin
+* width
+* height
+* display
