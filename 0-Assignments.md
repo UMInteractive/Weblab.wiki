@@ -46,7 +46,7 @@ Style your Resume using CSS styling elements
 * Style 2 elements (ie a, p, b, address, etc) - 10 points
 * Create and use 2 id - 20 points
 * Create and use 5 classes, use the classes more than once - 25 points
-* Make sure you validate your work - 5 points
+* Make sure you validate your work ([css validator](https://jigsaw.w3.org/css-validator/), [html validator](https://validator.w3.org/)) - 5 points
 
 # Responsive Site
 
