@@ -45,8 +45,8 @@ Style your Resume using CSS styling elements
 * Make sure you use an external stylesheet using the <link> tag. - 10 Points
 * Style 2 section html tag - 10 points
  * ie p, b, address, etc
-* Create and use 5 id - 25 points
-* Create and use 2 class - 20 points
+* Create and use 2 id - 20 points
+* Create and use 5 classes - 25 points
  * Must use each class more the once
 * Make sure the webpage and css works. - 5 points
 
