@@ -41,14 +41,12 @@ Style your Resume using CSS styling elements
 * Create 2 links
  * Set the color of the links and remove the underline. - 10 points
  * Style :hover effect. - 10 points
-* Use a custom font. - 10 points
+* Use one or two custom fonts - 10 points
 * Make sure you use an external stylesheet using the <link> tag. - 10 Points
-* Style 2 section html tag - 10 points
- * ie p, b, address, etc
-* Create and use 5 id - 25 points
-* Create and use 2 class - 20 points
- * Must use each class more the once
-* Make sure the webpage and css works. - 5 points
+* Style 2 elements (ie a, p, b, address, etc) - 10 points
+* Create and use 2 id - 20 points
+* Create and use 5 classes, use the classes more than once - 25 points
+* Make sure you validate your work ([css validator](https://jigsaw.w3.org/css-validator/), [html validator](https://validator.w3.org/)) - 5 points
 
 # Responsive Site
 
