@@ -165,29 +165,31 @@ Complete documentation on how to embed and customize fonts can be found [here](h
 
 #### Common CSS Properties
 
+For a list of more properties visit the [mozilla css reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
+
 ###### Text
 
-* color
-* font-family
-* font-customize
-* font-weight
-* text-declaration
-* text-align
-* list-styles
-* line-height
-* text-transform
-* text-indent
+* [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color)
+* [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family)
+* [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size)
+* [font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight)
+* [text-declaration](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration)
+* [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align)
+* [list-styles](https://developer.mozilla.org/en-US/docs/Web/CSS/list-style)
+* [line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight)
+* [text-transform](https://developer.mozilla.org/en-US/docs/Web/CSS/text-transform)
+* [text-indent](https://developer.mozilla.org/en-US/docs/Web/CSS/text-indent)
 
 
 
 ###### Grid and Position
 
-* border
-* border-width
-* border-style
-* border-color
-* padding
-* margin
-* width
-* height
-* display
+* [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
+* [border-width](https://developer.mozilla.org/en-US/docs/Web/CSS/border-width)
+* [border-style](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style)
+* [border-color](https://developer.mozilla.org/en-US/docs/Web/CSS/border-color)
+* [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)
+* [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
+* [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width)
+* [height](https://developer.mozilla.org/en-US/docs/Web/CSS/height)
+* [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display)
