@@ -41,7 +41,7 @@ CSS had built in function that let you decide what CSS to display. There are 2 w
 
 Here we use the @media CSS variable to change a CSS tag. It is always useful to have a default tag style. In our case our default state will be a background of blue. When the website is larger then 480px it turns orange, if it is under 400px it is green. Between 480px and 400px it is blue.
 
-###LOADING DIFFERENT CSS DOCUMENTS
+### LOADING DIFFERENT CSS DOCUMENTS
 
 Here was are using the media variable in the link tag allowing you to load different css documents depending on size.
 
@@ -91,7 +91,7 @@ Here was are using the media variable in the link tag allowing you to load diffe
 ```
 
 
-###IMPORT FROM ANOTHER CSS DOCUMENT
+### IMPORT FROM ANOTHER CSS DOCUMENT
 
 ```CSS
 @import "desktop.css";
