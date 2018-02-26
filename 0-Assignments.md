@@ -60,7 +60,7 @@ Points
  * Min. One uniquely styled page
   * i.e. gallery page
  * All pages must of relevant researched content
-* 2 External Style Sheets with media queries (80 points)
+* 1 External Style Sheet with media queries shared by all pages (80 points)
 * Create a wireframe/design drawing (10 Points)
  * One per page, add images to separate HTML page
 * HTML - 5 points
