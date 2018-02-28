@@ -1,5 +1,5 @@
 
-# Github Setup Assignment - 
+# Github Setup Assignment -
 Create a hw folder in your CIM111 repository folder. For each assignment create a folder.
 
 Create an index.html file in your hw folder. All assignments must be linked to this page.
@@ -55,15 +55,15 @@ For this assignment, you will be asked to create a personal site.  You must crea
 Points
 
 * Navigation
- * Min. 2 Different Layouts (30 points)
-* 3 Linked Pages - 75 points
- * Min. One uniquely styled page
-  * i.e. gallery page
- * All pages must of relevant researched content
-* 1 External Style Sheet with media queries shared by all pages (80 points)
+  * Min. 2 Different Layouts (30 points)
+* 3 Linked Pages - (75 points)
+  * Min. One uniquely styled page
+    * i.e. gallery page
+* All pages must of relevant researched content
+* 2 External Style Sheet with media queries shared by all pages (80 points)
 * Create a wireframe/design drawing (10 Points)
- * One per page, add images to separate HTML page
-* HTML - 5 points
+ * One per page
+* HTML - (5 points)
  * Must Used header, main, footer tags
  * Properly written
  * Styles where appropriate
