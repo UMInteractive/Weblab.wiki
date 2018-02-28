@@ -62,7 +62,7 @@ Points
 * All pages must of relevant researched content
 * 2 External Style Sheet with media queries shared by all pages (80 points)
 * Create a wireframe/design drawing (10 Points)
- * One per page
+  * One per page
 * HTML - (5 points)
  * Must Used header, main, footer tags
  * Properly written
