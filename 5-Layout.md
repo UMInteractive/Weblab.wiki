@@ -11,6 +11,7 @@ Using inline-block it only affects the elements the display property is applied 
 ## Grid
 
 http://learncssgrid.com/
+http://cssgrid.io
 
 ## Grid properties
 
