@@ -33,17 +33,46 @@ Download and place in your js folder
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
 ```
 
-## jQuery Assignment
+#### At the end of the body
 
-Create a one how-to html page. Create a recipe page or how to make something, i.e. craft. Your page should have a minimum of 5 steps. Take images or video. Use organizational tags and css to organize and style your page. Include ingredients, directions, and Tips.
+```javascript
+    $(document).ready(function(){
+          //all js goes in here
 
-Use jQuery to show and hide steps or images. You can use tabs example to cycle through different steps. You can also use the .html() or .css function to change or augment your html.
+        });
+```
+### .css();
 
-You need to have a minimum of :
+```javascript
+$(".box").css("background-color", "blue");
+```
 
-* 3 onclick, mouseover, mouseleave events
-* 1 show/hide events
-* 1 add html()
-* 1 add css()
+Allows you to change the css of a given tag
 
-Worth 100 points (25 points per event), 25 points for creativity/design
+### .html();
+
+```javascript
+$("#replace").html("<p>More information #1</p>");
+
+```
+
+Replaces a given tags html content
+
+### .show() .hide();
+
+```javascript
+
+$("#clickBox").show();
+
+$("#clickBox").hide();
+
+```
+
+### .toggle();
+
+```javascript
+
+
+$("#toggleBox").toggle(1000);
+
+```

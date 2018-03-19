@@ -84,7 +84,7 @@ Points
 
  Worth 100 points (25 points per event), 25 points for creativity/design
 
-# jQuery Assignment 2 (100 Points) Dec 6-7th
+# jQuery Assignment 2 - Plugins
 
  Choose and implement a jQuery plugin. Create a one page site about a place you would like to visit. You must apply the plugin on a minimum of 5 Elements or areas on your site.
 
