@@ -97,6 +97,7 @@ $("#clickBox").hide();
 $("#toggleBox").toggle(1000);
 
 ```
+Display or hide the matched elements
 
 ### .click();
 
