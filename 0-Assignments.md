@@ -104,28 +104,35 @@ Points
 
 ## FINAL PROJECT (300 POINTS)
 
+## Final Deliverables
+* Website
+* Creative Brief
+* Wireframes/Sketches
+* List 5 portfolios/websites that are inspirations
+* Online Marketing and SEO Plan
+* Google Analytics
+
   The final project will be either a website for a portfolio, a story, or on a subject you care deeply about. This assignment will be broken up into smaller segments:
 
   * Deploying a website (50 Points)
   * Design/Responsiveness (50 Points)
-  * Plugins  (50 Points) EC
+  * Plugins  (50 Points)
   * Posting and formatting content Your grade will be based on the following parameters:
     * Creativity (50 Points)
     * Making sure your images and content express the intent of your site
     * Change the theme you chose
     * Use plugins, colors, and fonts, to change the theme
-
   * Design and layout (project is professional in appearance)
    * Minimum of 5 posts/pages  (100 Points)
    * Make sure that images are properly scaled and fit in your layout
    * Content quality – Clear message (what are you saying)
    * Good use of plugins
 
-# Creative Brief & Wireframe
+### Creative Brief & Wireframe
 
-### List 5 portfolios you admire
+#### List 5 portfolios/websites that are inspirations
 
-### What’s a creative brief?
+#### What’s a creative brief?
 
      In the best cases, a creative brief is a document created through initial meetings, interviews, readings and discussions between a client and designer before any work begins. Throughout the project, the creative brief continues to inform and guide the work. A good creative brief will answer these questions:
      * What is this project?
@@ -147,10 +154,10 @@ Points
      10. People: Who are we reporting to? Who exactly is approving this work? Who needs to be informed of our progress? By what means?
 
 
-# ONLINE MARKETING AND SEO PLAN (50 POINTS)
+### ONLINE MARKETING AND SEO PLAN (50 POINTS)
 
   Come up with a marketing plan for your website. Explain your business rationale and how you are going to reach your target audience? Based on your objectives, come up with a marketing recommendation for your site. Choose either twitter, google adwords, or facebook. List what keywords are you going to buy? What is the duration of your campaign and total cost?
 
   Include screenshots of your campaign as well as your write up in a blog post or add in your hw index.
 
-  ## Remember to also put Google analytics on your site (25 POINTS)
+### Google analytics on your site (25 POINTS)
