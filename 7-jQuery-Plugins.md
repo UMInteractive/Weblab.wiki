@@ -15,3 +15,22 @@ http://www.creativebloq.com/jquery/top-jquery-plugins-6133175
 https://designshack.net/articles/javascript/40-awesome-jquery-plugins-you-need-to-check-out/
 
 https://plugins.jquery.com/
+
+https://www.creativebloq.com/jquery/top-jquery-plugins-6133175
+
+https://alvarotrigo.com/pagePiling
+
+https://github.com/alvarotrigo/fullPage.js
+
+https://www.pixxelfactory.net/jInvertScroll/
+
+https://panels.scotch.io/
+
+http://vodkabears.github.io/vide/
+
+http://simpleslider.bitlabs.nl/
+
+http://photopile-js.com/
+
+
+

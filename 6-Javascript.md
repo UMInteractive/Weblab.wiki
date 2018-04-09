@@ -46,8 +46,29 @@ Download and place in your js folder
 ```javascript
 $(".box").css("background-color", "blue");
 ```
+Allows you to change the style of a given element
 
-Allows you to change the css of a given tag
+### .addClass();
+
+```javascript
+$("#myId").addClass( "yourClass" );
+
+//multiple classes
+$("#myId").addClass( "yourClass anotherClass" );
+
+```
+Allows you to append a class to a given element
+
+### .removeClass();
+
+```javascript
+$("#myId").removeClass( "yourClass" );
+
+//add and remove at the same time
+$("#myId").addClass( "yourClass" ).removeClass( "anotherClass" );
+
+```
+Allows you to remove a class from a given element
 
 ### .html();
 
@@ -76,3 +97,20 @@ $("#clickBox").hide();
 $("#toggleBox").toggle(1000);
 
 ```
+Display or hide the matched elements
+
+### .click();
+
+```javascript
+$( "#target" ).click(function() {
+  console.log(“hello”);
+});
+```
+
+### .fadeOut() & .fadeIn()
+
+```javascript
+ $("#myDiv").fadeOut(1000);
+```
+Fades out in 1000 milliseconds. 
+
