@@ -7,4 +7,4 @@
   * Then under Custom Domain enter your web address
     * ie. http://www.example.com
   * Then you have to setup your domain to point to github in through your registrar.
- * [Read more on that process here](https://help.github.com/articles/quick-start-setting-up-a-custom-domain/)
+  * [Read more on that process here](https://help.github.com/articles/quick-start-setting-up-a-custom-domain/)
