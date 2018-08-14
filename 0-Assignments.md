@@ -1,13 +1,14 @@
 
-# Github Setup Assignment -
-Create a hw folder in your CIM111 repository folder. For each assignment create a folder.
+# Github Setup Assignment
 
-Create an index.html file in your hw folder. All assignments must be linked to this page.
-
-In your index.html page include:
-
-* Your name
-* List of links to assignments
+1. Create a CIM111 folder
+2. Create a hw folder in your CIM111 repository folder.
+ * For each assignment create a folder.
+3. Create an index.html file in your hw folder.
+ * All assignments must be linked to this page.
+  * In your index.html page include:
+   * Your name
+   * List of links to assignments
 
 # HTML/Resume Assignment
 
@@ -24,15 +25,21 @@ In your index.html page include:
 * Use meta author and description tags (10 Points)
 * Using heading tags for your different sections (10 Points)
 * Add a comment (5 Points)
-* address tag (You can use a fake or school address) (5 Points)
+* Address tag (You can use a fake or school address) (5 Points)
 * Create a table (10 Points)
-* ordered or unordered list (10 Points)
+* Ordered or unordered list (10 Points)
 * 2 links (a tags) (10 Points)
 * 2 italics or bold tags (10 Points)
-* Atleast one image (5 Points)
+* At least one image (5 Points)
 * Resume Styling (5 Points)
 
-Create a resume folder. Place an index.html file in the folder. Then place your code in that file. Create an images folder in your resume folder. When you are finished, place your resume folder in your ftp hw folder. Please link your folder on the index.html file in your hw folder.
+Create a resume folder. Place an index.html file in the folder. Then place your code in that file. Create an images folder in your resume folder. Please link your Resume folder on the index.html file in your hw folder.
+
+Folder Structure
+
+* Resume (folder)
+  * index.html (file)
+ * images (folder)
 
 
 # HTML/CSS Assignment
@@ -80,7 +87,7 @@ Points
  * 3 click, mouseover, mouseleave events
  * 1 show/hide events
  * 1 add html()
- * 1 add method that changes an elements style. 
+ * 1 add method that changes an elements style.
 
  Worth 100 points (25 points per event), 25 points for creativity/design
 
