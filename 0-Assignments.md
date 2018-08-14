@@ -3,7 +3,7 @@
 
 1. Create a CIM111 folder
 2. Create a hw folder in your CIM111 repository folder.
- * For each assignment create a folder.
+  * For each assignment create a folder.
 3. Create an index.html file in your hw folder.
  * All assignments must be linked to this page.
   * In your index.html page include:
