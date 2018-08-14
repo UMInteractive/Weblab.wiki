@@ -1,14 +1,24 @@
 
 # Github Setup Assignment
 
-1. Create a CIM111 folder
-2. Create a hw folder in your CIM111 repository folder.
+Using the repository we created in class.
+
+1. Create a hw folder in your CIM111 repository folder.
    * For each assignment create a folder.
-3. Create an index.html file in your hw folder.
+2. Create an index.html file in your hw folder.
    * All assignments must be linked to this page.
      * In your index.html page include:
        * Your name
        * List of links to assignments
+4. Make sure your github tab is visible
+   * *View => Toggle Git Tab*
+5. Click *Stage all*
+6. Write *Commit Message*
+7. Click *Commit to master*
+8. Find and Click the up and down arrows on the bottom right.
+9. Click *Push*
+
+
 
 # HTML/Resume Assignment
 
