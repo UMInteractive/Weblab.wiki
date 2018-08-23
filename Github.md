@@ -49,3 +49,15 @@ If configured correctly, will upload your changes to github.
 ## Markdown
 
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+### Github and Atom
+
+* Make sure your github tab is visible
+  * *View => Toggle Git Tab*
+* Click *Stage all*
+* Write *Commit Message*
+* Click *Commit to master*
+* Find and Click the up and down arrows on the bottom right.
+* Click *Push*
+
+*If you make any additional changes please make sure to save and upload your assignment again*

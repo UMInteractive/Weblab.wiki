@@ -8,8 +8,11 @@ Using the repository we created in class.
 2. Create an index.html file in your hw folder.
    * All assignments must be linked to this page.
      * In your index.html page include:
-       * Your name
+       * Your name in an h1 tag
        * List of links to assignments
+         * Use an ordered or unordered list
+         * Place an a tag in your list element with the correct link to your assignments.
+3. When you are done making changes and throughout the creation of your assignment save your work.         
 4. Make sure your github tab is visible
    * *View => Toggle Git Tab*
 5. Click *Stage all*
@@ -18,7 +21,7 @@ Using the repository we created in class.
 8. Find and Click the up and down arrows on the bottom right.
 9. Click *Push*
 
-
+*If you make any additional changes please make sure to save and upload your assignment again*
 
 # HTML/Resume Assignment
 
