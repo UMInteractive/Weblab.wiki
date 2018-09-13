@@ -25,6 +25,8 @@
 
 Chapters 1-5
 
+## [HTML Validator](https://jsonformatter.org/html-validator)
+
 ### Important HTML Tags
 
 For an in depth overview of HTML5 tags visit the [HTML5 Doctor](http://html5doctor.com/)
