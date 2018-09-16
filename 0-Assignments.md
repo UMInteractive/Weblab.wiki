@@ -38,12 +38,12 @@ Using the repository we created in class.
 * Use meta author and description tags (10 Points)
 * Using heading tags for your different sections (10 Points)
 * Add a comment (5 Points)
-* Address tag (You can use a fake or school address) (5 Points)
+* Address tag (You can use a fake or school address) (10 Points)
 * Create a table (10 Points)
 * Ordered or unordered list (10 Points)
 * 2 links (a tags) (10 Points)
 * 2 italics or bold tags (10 Points)
-* At least one image (5 Points)
+* At least one image (10 Points)
 * Resume Styling (5 Points)
 
 Create a resume folder. Place an index.html file in the folder. Then place your code in that file. Create an images folder in your resume folder. Please link your Resume folder on the index.html file in your hw folder.
