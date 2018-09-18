@@ -64,8 +64,9 @@ Style your Resume using CSS styling elements
 * Use one or two custom fonts - 10 points
 * Make sure you use an external stylesheet using the <link> tag. - 10 Points
 * Style 2 elements (ie a, p, b, address, etc) - 10 points
-* Create and use 2 id - 20 points
-* Create and use 5 classes, use the classes more than once - 25 points
+* Create and use 5 id - 25 points
+* Create and use 2 classes, use the classes more than once - 20 points
+  * Explore a new CSS Property: Find a property from this [list (Mozilla CSS Reference)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) and use it in at least one id or class
 * Make sure you validate your work ([css validator](https://jigsaw.w3.org/css-validator/), [html validator](https://validator.w3.org/)) - 5 points
 
 # Responsive Site
