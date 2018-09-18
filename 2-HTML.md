@@ -280,4 +280,4 @@ For more info [read](https://www.coffeecup.com/help/articles/absolute-vs-relativ
 
 Think of sections like chapters of a book. They all have something to do with each other. Articles are stories, blog posts, or piece that can stand on there own.
 
-[About Semantic Elements](http://vanseodesign.com/web-design/html5-semantic-elements/)
+#### [About Semantic Elements: Read Structural Semantic Elements and The Difference Between Sections and Articles](http://vanseodesign.com/web-design/html5-semantic-elements/)
