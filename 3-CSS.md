@@ -12,6 +12,9 @@ Pages 228-336
 
 [&#x1f453; How CSS Works](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/How_CSS_works)
 
+[Web Colors](WebColors)
+
+
 CSS works by using selectors. Selectors are the ways you target elements on the page.
 
 CSS can be written using three methods:
@@ -193,6 +196,3 @@ For a list of more properties visit the [mozilla css reference](https://develope
 * [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width)
 * [height](https://developer.mozilla.org/en-US/docs/Web/CSS/height)
 * [display](https://developer.mozilla.org/en-US/docs/Web/CSS/display)
-
-
-###### [Web Colors](WebColors.md)
