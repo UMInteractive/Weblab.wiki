@@ -19,18 +19,18 @@ jQuery is a library (collection of code) designed to facilitate working with the
 
 Download and place in your js folder
 
-[Right click and save link as to download jQuery](https://code.jquery.com/jquery-3.2.1.min.js)
+[Right click and save link as to download jQuery](https://code.jquery.com/jquery-3.3.1.min.js)
 
 #### Local Version
 
 ```HTML
-<script src="js/jquery-3.2.1.min.js"></script>
+<script src="js/jquery-3.3.1.min.js"></script>
 ```
 
 #### Remote Version
 
 ```HTML
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 ```
 
 #### At the end of the body
@@ -112,5 +112,4 @@ $( "#target" ).click(function() {
 ```javascript
  $("#myDiv").fadeOut(1000);
 ```
-Fades out in 1000 milliseconds. 
-
+Fades out in 1000 milliseconds.
