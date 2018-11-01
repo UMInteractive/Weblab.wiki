@@ -2,7 +2,7 @@
 
 ## Class Examples
 
-http://fancyapps.com/fancybox/
+https://fancyapps.com/fancybox/3/
 
 https://github.com/davatron5000/Lettering.js
 
@@ -31,6 +31,3 @@ http://vodkabears.github.io/vide/
 http://simpleslider.bitlabs.nl/
 
 http://photopile-js.com/
-
-
-
