@@ -126,32 +126,37 @@ Points
 ## FINAL PROJECT (300 POINTS)
 
 ## Final Deliverables
-* Website
-* Creative Brief
-* Wireframes/Sketches
-* List 5 portfolios/websites that are inspirations
-* Online Marketing and SEO Plan
-* Google Analytics
+* Website (300 Points)
+* Creative Brief (25 Points)
+* Wireframes/Sketches (25 Points)
+* Online Marketing and SEO Plan (25 Points)
+* Google Analytics (25 Points)
 
   The final project will be either a website for a portfolio, a story, or on a subject you care deeply about. This assignment will be broken up into smaller segments:
 
   * Deploying a website (50 Points)
   * Design/Responsiveness (50 Points)
-  * Plugins  (50 Points)
+  * jQuery and jQuery Plugins (50 Points)
+  * Creativity (50 Points)
+  * Minimum of 5 posts/pages (100 Points)
   * Posting and formatting content Your grade will be based on the following parameters:
-    * Creativity (50 Points)
     * Making sure your images and content express the intent of your site
-    * Change the theme you chose
-    * Use plugins, colors, and fonts, to change the theme
-  * Design and layout (project is professional in appearance)
-   * Minimum of 5 posts/pages  (100 Points)
+    * Use HTML structure and semantic tags to provide information hierarchy
+    * Use CSS tags such as, colors, fonts, grid, etc to create a theme and design for your website.
+    * Use HTML and CSS tags to create professional design and layout for your project.
    * Make sure that images are properly scaled and fit in your layout
-   * Content quality – Clear message (what are you saying)
-   * Good use of plugins
+   * Content quality – Clear message (what are you trying to saying)
+   * Use jQuery functions and plugins to add thoughtful interaction to your website
 
-### Creative Brief & Wireframe
+### Creative Brief, Wireframe, inspirations
 
-#### List 5 portfolios/websites that are inspirations
+In your final project folder, make sure you include the following information
+
+* Wireframes (25 Points)
+  * Create simple layouts for each distinct pages, scan or take pictures of your designs and place them in your project folder
+* Creative brief (25 Points)
+  * Look at the section below and answer all the appropriate questions (The more details the better!)
+  * List 5 portfolios/websites that are inspirations
 
 #### What’s a creative brief?
 
@@ -175,7 +180,7 @@ Points
      10. People: Who are we reporting to? Who exactly is approving this work? Who needs to be informed of our progress? By what means?
 
 
-### ONLINE MARKETING AND SEO PLAN (50 POINTS)
+### ONLINE MARKETING AND SEO PLAN (25 POINTS)
 
   Come up with a marketing plan for your website. Explain your business rationale and how you are going to reach your target audience? Based on your objectives, come up with a marketing recommendation for your site. Choose either twitter, google adwords, or facebook. List what keywords are you going to buy? What is the duration of your campaign and total cost?
 
