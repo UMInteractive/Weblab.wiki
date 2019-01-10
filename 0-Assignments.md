@@ -71,23 +71,25 @@ Style your Resume using CSS styling elements
 
 # Responsive Site
 
-For this assignment, you will be asked to create a personal site.  You must create a 3-page minimum responsive website about a special topic. Choose a hobby, cause, or any topic you might be interested in. Use media queries to create a dynamic multi-column layout.
+For this assignment, you will be asked to create a personal site.  For this assignment you will need to use css grid and media queries to create a dynamic one page responsive website. Choose a hobby, cause, or a topic you might be interested in. Your site will need to have a desktop and a mobile view.
 
 Points
 
-* Navigation
-  * Min. 2 Different Layouts (30 points)
-* 3 Linked Pages - (75 points)
-  * Min. One uniquely styled page
-    * i.e. gallery page
-* All pages must of relevant researched content
-* 2 External Style Sheet with media queries shared by all pages (80 points)
-* Create a wireframe/design drawing (10 Points)
-  * One per page
-* HTML - (5 points)
+* Desktop and Mobile Layouts
+  * External Style Sheets for each
+  * Styling each layout (80 points)
+  * Mobile and Desktop Navigation (40 points)
+* 4 different multi row/column grid content sections - (60 points)
+  * Examples
+    * Gallery
+    * Multi column text
+    * Text and Image
+* HTML - (10 points)
  * Must Used header, main, footer tags
  * Properly written
  * Styles where appropriate
+* Create a wireframe/design drawing (10 Points)
+
 
 
 # jQuery Assignment 1 - How to Website
@@ -107,7 +109,7 @@ Points
 
 # jQuery Assignment 2 - Plugins
 
- Choose and implement a jQuery plugin. Create a one page site about a place you would like to visit. You must apply the plugin on a minimum of 5 Elements or areas on your site.
+ Choose and implement a jQuery plugin. Create a one page site. You must apply the plugin on a minimum of 5 Elements or areas on your site.
 
  Name your site vacation folder
 
@@ -116,9 +118,9 @@ Points
 * 50 points – 10 points per element used
 * 30 points – HTML/CSS and Creativity
   * Must Haves:
-  * 5 Images of the location (10 points)
-  * 5 item List of landmarks, sightseeing areas, or restaurants with links to websites about landmark (5 points)
-  * 1 Header and Intro paragraph of location (5 points)
+  * Minimum 5 Images (10 points)
+  * 5 item List (5 points)
+  * 1 Header and Intro paragraph (5 points)
   * Using CSS Creatively (10 Points)
   * Making your site presentable
 
@@ -132,21 +134,22 @@ Points
 * Online Marketing and SEO Plan (25 Points)
 * Google Analytics (25 Points)
 
-  The final project will be either a website for a portfolio, a story, or on a subject you care deeply about. This assignment will be broken up into smaller segments:
+  The final project will be either a website for a portfolio, a story, or on a subject you care deeply about.
 
-  * Deploying a website (50 Points)
-  * Design/Responsiveness (50 Points)
+  * Deploying/Presenting final website (50 Points)
+  * Responsiveness Requirements (100 Points)
+    * Use of Media Queries
+    * Desktop and Mobile Layouts
+    * Using CSS grid  
   * jQuery and jQuery Plugins (50 Points)
-  * Creativity (50 Points)
-  * Minimum of 5 posts/pages (100 Points)
-  * Posting and formatting content Your grade will be based on the following parameters:
+    * Use jQuery functions and plugins to add thoughtful interaction to your website
+  * Design/Creativity (100 Points)
     * Making sure your images and content express the intent of your site
     * Use HTML structure and semantic tags to provide information hierarchy
     * Use CSS tags such as, colors, fonts, grid, etc to create a theme and design for your website.
     * Use HTML and CSS tags to create professional design and layout for your project.
-   * Make sure that images are properly scaled and fit in your layout
-   * Content quality – Clear message (what are you trying to saying)
-   * Use jQuery functions and plugins to add thoughtful interaction to your website
+    * Make sure that images are properly scaled and fit in your layout
+    * Content quality – Clear message (what are you trying to saying)
 
 ### Creative Brief, Wireframe, inspirations
 
