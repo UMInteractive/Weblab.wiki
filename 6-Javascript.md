@@ -4,6 +4,10 @@
 
 Javascript is a programming language primarily  used to interact with elements of the DOM (Document Object Model).
 
+![Document Object Model](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/DOM-model.svg/500px-DOM-model.svg.png)
+
+[Author: Birger Eriksson](https://en.wikipedia.org/wiki/Document_Object_Model)
+
 Javascript can be placed:
 
 * In your html file inside script tags in the
