@@ -13,7 +13,7 @@ Javascript is a programming language primarily used to interact with elements of
 
 ## WHAT IS JQUERY?
 
-jQuery is a library (collection of code) designed to facilitate working with the DOM.
+jQuery is a library (collection of code) designed to facilitate working with the DOM. To work with jquery you need to include the jquery library in your html code using the <script> tag and then write your own javascript/jquery commands inside another script tag.
 
 ## 2 WAYS TO USE JQUERY
 
@@ -52,9 +52,6 @@ The placement of the your jquery version and your own script should be placed in
 
         });
 </script>
-
-
-
 ```
 ### .css();
 
