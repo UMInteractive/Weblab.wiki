@@ -2,7 +2,7 @@
 
 ### WHAT IS JAVASCRIPT?
 
-Javascript is a programming language primarily  used to interact with elements of the DOM (Document Object Model).
+Javascript is a programming language primarily used to interact with elements of the DOM (Document Object Model). The DOM is how website structure is broken up in to a tree hierarchy. 
 
 ![Document Object Model](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/DOM-model.svg/500px-DOM-model.svg.png)
 
@@ -21,17 +21,22 @@ jQuery is a library (collection of code) designed to facilitate working with the
 
 #### 2 WAYS TO USE JQUERY
 
-Download and place in your js folder
-
-[Right click and save link as to download jQuery](https://code.jquery.com/jquery-3.3.1.min.js)
-
 #### Local Version
+
+Using a local version you are going to use a relative link to link your jquery file. The advantage of using a local version is that you have control of what version of jquery your website uses. It also ensures that your website has its own hosted version of jquery on your server.
 
 ```HTML
 <script src="js/jquery-3.3.1.min.js"></script>
 ```
 
+Download and place in your js folder
+
+[Right click and save link as to download jQuery](https://code.jquery.com/jquery-3.3.1.min.js)
+
+
 #### Remote Version
+
+You can use a absolute link to link your jquery file to a hosted jquery version. The advantage of remotely linking to jquery is that it allows you to easily upgrade to newer versions of jquery. Your setup is much easier. A disadvantage is if the server where the jquery file is hosted goes down, then your jquery will not work.
 
 ```HTML
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
