@@ -30,4 +30,10 @@ http://vodkabears.github.io/vide/
 
 http://simpleslider.bitlabs.nl/
 
-http://photopile-js.com/
+https://github.com/bigbhowell/photopile-js
+
+http://www.thepetedesign.com/demos/tiltedpage_scroll_demo.html
+
+https://zurb.com/playground/twentytwenty
+
+https://nanogallery2.nanostudio.org/
